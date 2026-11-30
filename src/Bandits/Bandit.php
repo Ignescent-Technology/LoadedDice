@@ -11,7 +11,7 @@ final class Bandit
     private ExperimentalData $experimentalData;
 
     public function __construct(
-        private readonly BanditStrategy $strategy,
+        private readonly BanditStrategy $strategy = new ThompsonSamplingBeta(),
         ?ExperimentalData $experimentalData = null,
     )
     {

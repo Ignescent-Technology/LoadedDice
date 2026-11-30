@@ -12,7 +12,7 @@ use Random\Randomizer;
 final class ThompsonSamplingBeta implements BanditStrategy
 {
     public function __construct(
-        protected Randomizer $randomizer,
+        protected Randomizer $randomizer = new Randomizer(),
     )
     {
     }
