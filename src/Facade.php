@@ -42,7 +42,7 @@ final readonly class Facade
     }
 
     /**
-     * @param string $objectIdentifier Identifier for the object to be mapped to sites.
+     * @param string|Stringable $objectIdentifier Identifier for the object to be mapped to sites.
      * @param array<string, float|int> $weightedSites A map of element to weight. Missing elements will default to 1.0.
      * @param int $siteCount How many sites to return for the object..
      * @return array<string>
@@ -50,7 +50,7 @@ final readonly class Facade
      * @link https://en.wikipedia.org/wiki/Rendezvous_hashing
      */
     public static function weightedRendezvous(
-        string $objectIdentifier,
+        string|Stringable $objectIdentifier,
         array $weightedSites,
         int $siteCount = 1,
     ): array
