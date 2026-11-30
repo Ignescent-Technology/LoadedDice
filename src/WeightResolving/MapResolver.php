@@ -7,15 +7,15 @@ use Stringable;
 /**
  * Array map-backed weight resolver for weighted rendezvous hashing.
  */
-final class MapResolver implements WeightResolver
+final readonly class MapResolver implements WeightResolver
 {
     /**
      * @param array<string, float|int> $weights A map of element to weight.
      * @param float|int $defaultWeight The default weight to use for elements not found in the map, defaulting to 1.0.
      */
     public function __construct(
-        private readonly array $weights,
-        private readonly float|int $defaultWeight = 1.0,
+        private array     $weights,
+        private float|int $defaultWeight = 1.0,
     )
     {
     }
