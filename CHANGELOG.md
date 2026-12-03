@@ -5,6 +5,19 @@ All notable changes to `ignescent/loaded-dice` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-11-18
+
+### Added
+- Default `ThompsonSamplingBeta` strategy for `Bandit` and default `Randomizer` for `ThompsonSamplingBeta`.
+- Support for `Stringable` identifiers in `Facade::weightedRendezvous()`.
+
+### Changed
+- Made `MapResolver` a readonly class.
+- Updated rendezvous hashing and random oracle examples to use classes directly.
+
+### Fixed
+- Explicitly declared the Laravel `rendezvous` collection macro's weighted sites parameter nullable.
+
 ## [1.0.0] - 2026-11-18
 
 ### Added
